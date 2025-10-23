@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="custom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Workbench&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Workbench&display=swap" rel="stylesheet">
+
+  <title>The Chosen</title>
+
+  <style>
+
+html{
+  background-color: rgb(82, 163, 234); 
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Michroma", sans-serif;
+}
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <h1>Fashion</h1>
+</header>
+
+<div class="parallelogram">
+</div>
+
+<div class="rectangle" style="height: 50px;">
+</div>
+
+<div class="navparallelogram">
+</div>
+
+<nav>
+  <button onclick="myFunction()" class="dropbtn">Menu</button>
+  <div id="myDropdown" class="dropdown-content">
+    <ul>
+      <li><a href="index.html">Synopsis</a></li>
+      <li><a href="characters.html">Characters</a></li>
+      <li><a href="fashion.html">Fashion</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<main>
+  <div class="cycle-slideshow">
+    <img src="images/pt1_1.JPG" alt="outer city" style="width: 60%;">
+    <img src="images/pt1_2.JPG" alt="outer city" style="width: 60%;">
+    <img src="images/pt1_3.jpg" alt="outer city" style="width: 60%;">
+  </div>
+
+
+  <p>The Innercity, is a rather sterile place with an emphasis on being clean and orderly. With 
+    that, much like the building themselves, the Innercity citizens dress in while with only having minimal 
+    accents of black. The style utilizes many linear accents and will play with asymmetrical proportions. 
+    While personalization is allowed, as a unit, it is as clear as day, who is a citizen of the Innercity.
+  </p>
+     <div></div>
+  <p>Those who in particlar work for the government are one another level of conhesion, having even more 
+    clean cut outfits that scream authority. They often wear straigher cuts of clothing and will chose to 
+    opt out of the black lined accents, usually having a lighter or reflective color instead. 
+  </p>
+  <div></div>
+
+
+  <div class="cycle-slideshow" style="margin-top: 12%;">
+    <img src="images/pt2_1.jpg" alt="underground" style="width: 60%;">
+    <img src="images/pt2_2.jpg" alt="underground" style="width: 60%;">
+    <img src="images/pt2_3.jpg" alt="underground" style="width: 60%;">
+</main>
+
+
+
+
+<aside>
+  <p>The Outercity is a a place with a more typical cyberpunk aesthetic. The type of clothing you 
+    would find the citizens wearing is techwear, with glowing or reflective accents. People wear 
+    baggier outerwear that can withstand the ever changing weather conditions of the Outercity. 
+   </p>
+   <div></div>
+
+
+   <p>Oftentimes, people in the underground scene will have elements of their outfits that will conceal their face both in 
+    a pratical sense where it helps them withstand the elements, but also many times, people will 
+    target or be targeted by one another in order to get by. They are more probable to having a mask 
+    to hide their face to whatever business they may be up to.
+   </p>
+   <div></div>
+
+
+   <div class="cycle-slideshow">
+    <img src="images/innerwear_1.jpg" alt="inner city" style="width: 80%;">
+    <img src="images/innerwear_2.jpg" alt="inner city" style="width: 80%;">
+    <img src="images/innerwear_3.jpg" alt="inner city" style="width: 80%;">
+</div>
+
+
+<p>In the second half of the story, it has been a few years the climax of part one, and the conditions of the Outercity 
+  has changed. The conditions has changed, and so has the fashion. People are now dressed in more elongated and flowier 
+  pieces. It is almost minimalist in a way, with a preference for natural textures of the fabric and 
+  neutral colors. Large hoods are a big trend, a callback to liking to concealing their faces like before. 
+</p>
+ <div></div>
+<p>This shift is meant to respresent the change of the alleged integration of the Innercity towards the Outercity, 
+  yet clearly a seperate division that never went away. The influence is there, yet not fully accepted.
+</p>
+</aside>
+
+
+<footer>
+  an intro work in progress site about an unplublished web comic
+</footer>
+
+
+
+  <script>
+    /* When the user clicks on the button, 
+    toggle between hiding and showing the dropdown content */
+    function myFunction() {
+      document.getElementById("myDropdown").classList.toggle("show");
+    }
+    
+    // Close the dropdown if the user clicks outside of it
+    window.onclick = function(event) {
+      if (!event.target.matches('.dropbtn')) {
+        var dropdowns = document.getElementsByClassName("dropdown-content");
+        var i;
+        for (i = 0; i < dropdowns.length; i++) {
+          var openDropdown = dropdowns[i];
+          if (openDropdown.classList.contains('show')) {
+            openDropdown.classList.remove('show');
+          }
+        }
+      }
+    }
+    </script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+<script src="https://malsup.github.io/jquery.cycle2.js"></script>
+
+</body>
+</html>

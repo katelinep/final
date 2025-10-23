@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="custom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Workbench&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Workbench&display=swap" rel="stylesheet">
+
+  <title>The Chosen</title>
+
+  <style>
+
+html{
+  background-color: rgb(82, 163, 234); 
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Michroma", sans-serif;
+}
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <h1>Setting</h1>
+</header>
+
+<div class="parallelogram">
+</div>
+
+<div class="rectangle" style="height: 50px;">
+</div>
+
+<div class="navparallelogram">
+</div>
+
+<nav>
+  <button onclick="myFunction()" class="dropbtn">Menu</button>
+  <div id="myDropdown" class="dropdown-content">
+    <ul>
+      <li><a href="index.html">Synopsis</a></li>
+      <li><a href="characters.html">Characters</a></li>
+      <li><a href="fashion.html">Fashion</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<main>
+  <div class="cycle-slideshow">
+    <img src="images/outside_1.JPG" alt="outer city" style="width: 65%;">
+    <img src="images/outside_2.JPG" alt="outer city" style="width: 65%;">
+    <img src="images/outside_3.JPG" alt="outer city" style="width: 65%;">
+  </div>
+
+
+  <p>The Innercity, the place eveyone wants to be. To be with or in power alongside the government 
+      system. A technologically advanced environment encased within a large dome. The buildings and 
+      outside enviroment is clean. Bare. Sterile. There is a lack of color, with most things being 
+      default to a white color. For those living in the dome, it seems normal, but those in the Outercity
+      know better. An artifical environment with little room for things that clearly do not belong.
+  </p>
+     <div></div>
+  <p>While those from the Outercity are allowed to pass and be within the dome, there is a clear 
+      sense of discrimination and distain for anything associated with the Outercity. Under very specific
+      circumstances are those from the Outercity allowed to pass through or even move into the Innercity. 
+  </p>
+  <div></div>
+
+
+  <div class="cycle-slideshow" style="margin-top: 12%;">
+    <img src="images/underground_1.jpg" alt="underground" style="width: 65%;">
+    <img src="images/underground_2.jpg" alt="underground" style="width: 65%;">
+    <img src="images/underground_3.jpg" alt="underground" style="width: 65%;">
+</main>
+
+
+
+
+<aside>
+  <p>The main characters live in outside the dome of the capital and Innercity, referred to 
+    as the Outercity. It is an area patrolled by the Innercity, yet not regulated by them.
+    The Outercity is a concrete jungle, with plants growing over almost every inch of the city.
+    Much like these plants, the occupants of the Outercity do their best to thrive despite the harsh conditions.
+    Everyone is subjected to the increasingly bipolar changes of the biome and must make do without the aid of 
+    the government.
+   </p>
+   <div></div>
+
+
+   <p>Both working and living conditions in the Outercity is not the greatest, often harder labor
+    and less than noble ways of work are the ways to get by. Living as a "family" is difficult and
+    often people live as factions/groups over close and trusted individuals. Fend for yourself, or 
+    find a path to the Innercity.
+   </p>
+   <div></div>
+
+
+   <div class="cycle-slideshow">
+    <img src="images/innercity_1.JPG" alt="inner city" style="width: 85%;">
+    <img src="images/innercity_2.JPG" alt="inner city" style="width: 85%;">
+    <img src="images/innercity_3.JPG" alt="inner city" style="width: 85%;">
+</div>
+
+
+<p>Connecting the Innercity and the Outercity is an expansive area of underground tunnels. While relatively 
+  unutilized by the Innercity aside from their transportation system, these tunnels are well lived by the 
+  people of the Outercity. While in the daytime, the Outercity looks crisp and fresher with its overgrown flora and quieter streets, 
+  the city and its underground scene transforms as the nighttime falls. Light pollution from artifical lights 
+  and smoke fills the air as the people come to roam and handle their business.
+</p>
+ <div></div>
+<p>The nighttime and the tunnels are where the Innercity does not dare to cross, making it the perfect stage
+  for the misfits and more shadier business to occur. Going to the underground, it is notorious for black market 
+  deals and other less than legal things will occur.
+</p>
+</aside>
+
+
+<footer>
+  an intro work in progress site about an unplublished web comic
+</footer>
+
+
+
+  <script>
+    /* When the user clicks on the button, 
+    toggle between hiding and showing the dropdown content */
+    function myFunction() {
+      document.getElementById("myDropdown").classList.toggle("show");
+    }
+    
+    // Close the dropdown if the user clicks outside of it
+    window.onclick = function(event) {
+      if (!event.target.matches('.dropbtn')) {
+        var dropdowns = document.getElementsByClassName("dropdown-content");
+        var i;
+        for (i = 0; i < dropdowns.length; i++) {
+          var openDropdown = dropdowns[i];
+          if (openDropdown.classList.contains('show')) {
+            openDropdown.classList.remove('show');
+          }
+        }
+      }
+    }
+    </script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+<script src="https://malsup.github.io/jquery.cycle2.js"></script>
+
+</body>
+</html>

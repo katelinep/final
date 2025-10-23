@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="custom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Workbench&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Workbench&display=swap" rel="stylesheet">
+
+  <title>The Chosen</title>
+
+  <style>
+
+html{
+  background-color: rgb(82, 163, 234); 
+  }
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Michroma", sans-serif;
+}
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <h1>The Chosen</h1>
+</header>
+
+<div class="parallelogram">
+</div>
+
+<div class="rectangle" style="height: 50px;">
+</div>
+
+<div class="navparallelogram">
+</div>
+
+<nav>
+  <button onclick="myFunction()" class="dropbtn">Menu</button>
+  <div id="myDropdown" class="dropdown-content">
+    <ul>
+      <li><a href="index.html">Synopsis</a></li>
+      <li><a href="setting.html">Setting</a></li>
+      <li><a href="characters.html">Characters</a></li>
+      <li><a href="fashion.html">Fashion</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<main>
+  <div><img src="images/portrait.jpg" alt="self portrait" style="width: 60%;">
+  </div>
+</main>
+
+<aside>
+  <p>I am Malbokki/Kasumi. I am a graphic designer and illustrator. I have a lot of passion for 
+    many art forms and have many ideas that have yet to come to fruition. The Chosen is a story based on 
+    a highschool english assignment I wrote as a freshman. Since then, it has been a comic that I have wanted 
+    to develop since and am slowly rebuilding into a more full fledged story with lots of world building. 
+  </p>
+</aside>
+
+
+<footer>
+  an intro work in progress site about an unplublished web comic
+</footer>
+
+  <script>
+    /* When the user clicks on the button, 
+    toggle between hiding and showing the dropdown content */
+    function myFunction() {
+      document.getElementById("myDropdown").classList.toggle("show");
+    }
+    
+    // Close the dropdown if the user clicks outside of it
+    window.onclick = function(event) {
+      if (!event.target.matches('.dropbtn')) {
+        var dropdowns = document.getElementsByClassName("dropdown-content");
+        var i;
+        for (i = 0; i < dropdowns.length; i++) {
+          var openDropdown = dropdowns[i];
+          if (openDropdown.classList.contains('show')) {
+            openDropdown.classList.remove('show');
+          }
+        }
+      }
+    }
+    </script>
+
+</body>
+</html>
